@@ -14,6 +14,9 @@ limitations under the License. -->
 
 [English](./README.md) | [中文](./README_zh.md)
 
+> [!IMPORTANT]
+> This repository is no longer maintained. xLLM-service has moved to the [`xllm-service` directory in the xLLM repository](https://github.com/xLLM-AI/xllm/tree/main/xllm-service).
+
 <p align="center">
     <img src="docs/assets/xllm_service_title.png" alt="xLLM" style="width:50%; height:auto;">
 </p>

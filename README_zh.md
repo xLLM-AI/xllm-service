@@ -14,6 +14,8 @@ limitations under the License. -->
 
 [English](./README.md) | [中文](./README_zh.md)
 
+> [!IMPORTANT]
+> 本仓库已不再维护。xLLM-service 已整体迁移至 xLLM，请移步 [xLLM 仓库的 `xllm-service` 目录](https://github.com/xLLM-AI/xllm/tree/main/xllm-service)。
 
 <p align="center">
     <img src="docs/assets/xllm_service_title.png" alt="xLLM" style="width:50%; height:auto;">
